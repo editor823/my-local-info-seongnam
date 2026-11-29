@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "events": [
     {
       "id": "event-1",
@@ -860,6 +860,18 @@
       "target": "광주시에 거주하며 주민등록이 되어 있는 장애 정도가 심한 장애인 가구",
       "summary": "장애 정도가 심한 장애인이 실제 거주하는 가구의 가정용 상·하수도 요금을 매월 10톤까지 감면 지원합니다.",
       "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005520&bnefType=all&svcId=554000000117"
+    },
+    {
+      "id": "554000000118",
+      "name": "명절맞이 소외계층 위문",
+      "title": "명절맞이 소외계층 위문",
+      "category": "혜택",
+      "startDate": "2024-05-18",
+      "endDate": "상시",
+      "location": "광주시",
+      "target": "광주시 관내 사회복지시설 및 기초생활수급자(생계·의료 급여 수급 가구)",
+      "summary": "명절을 맞아 관내 사회복지시설에 위문물품을 전달하고, 기초생활수급자에게 명절 상품권을 지원합니다.",
+      "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005544&bnefType=all&svcId=554000000118"
     }
   ]
 }
