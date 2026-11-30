@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "events": [
     {
       "id": "event-1",
@@ -872,6 +872,18 @@
       "target": "광주시 관내 사회복지시설 및 기초생활수급자(생계·의료 급여 수급 가구)",
       "summary": "명절을 맞아 관내 사회복지시설에 위문물품을 전달하고, 기초생활수급자에게 명절 상품권을 지원합니다.",
       "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005544&bnefType=all&svcId=554000000118"
+    },
+    {
+      "id": "554000000119",
+      "name": "출산장려금 지원",
+      "title": "출산장려금 지원",
+      "category": "혜택",
+      "startDate": "2024-05-19",
+      "endDate": "상시",
+      "location": "광주시",
+      "target": "광주시에 180일 이상 주민등록을 두고 거주한 부모(보호자)의 출생 또는 입양 아동",
+      "summary": "출생아 1인당 100만 원의 출산장려금을 경기지역화폐(광주사랑카드)로 지급합니다.",
+      "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005636&bnefType=all&svcId=554000000119"
     }
   ]
 }
