@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "events": [
     {
       "id": "event-1",
@@ -884,6 +884,18 @@
       "target": "광주시에 180일 이상 주민등록을 두고 거주한 부모(보호자)의 출생 또는 입양 아동",
       "summary": "출생아 1인당 100만 원의 출산장려금을 경기지역화폐(광주사랑카드)로 지급합니다.",
       "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005636&bnefType=all&svcId=554000000119"
+    },
+    {
+      "id": "554000000120",
+      "name": "경기도 광주시 한부모 가구 감면(상·하수도)",
+      "title": "경기도 광주시 한부모 가구 감면(상·하수도)",
+      "category": "혜택",
+      "startDate": "2025-05-18",
+      "endDate": "상시",
+      "location": "광주시",
+      "target": "광주시에 거주하는 저소득 한부모가족 및 조손가족",
+      "summary": "저소득 한부모 및 조손 가구에 매월 가정용 수도요금 10㎥에 해당하는 금액을 감면 지원합니다.",
+      "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806094&bnefType=all&svcId=554000000120"
     }
   ]
 }
