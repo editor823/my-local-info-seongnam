@@ -4,9 +4,10 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # 매일 아침 한국시간 7시 15분 (UTC 22시 15분, 정각 대기열 지연 방지)
-    - cron: '15 22 * * *'
+  # [운영자 요청] 매일 자동 수집·AI 글 발행을 중지했습니다.
+  # schedule:
+  #   # 매일 아침 한국시간 7시 15분 (UTC 22시 15분, 정각 대기열 지연 방지)
+  #   - cron: '15 22 * * *'
   workflow_dispatch:
 
 permissions:
@@ -71,20 +72,21 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
-      # 아침 실행 시 성공 알림 전송
-      - name: Send Telegram Notification (Success)
-        if: success() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
-        run: node scripts/send-telegram.js
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          NOTIFY_STATUS: success
+      # [운영자 요청] 텔레그램 알림 중지
+      # # 아침 실행 시 성공 알림 전송
+      # - name: Send Telegram Notification (Success)
+      #   if: success() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+      #   run: node scripts/send-telegram.js
+      #   env:
+      #     TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      #     TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      #     NOTIFY_STATUS: success
 
-      # 오류 발생 시 즉시 실패 알림 전송
-      - name: Send Telegram Notification (Failure)
-        if: failure() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
-        run: node scripts/send-telegram.js
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          NOTIFY_STATUS: fail
+      # # 오류 발생 시 즉시 실패 알림 전송
+      # - name: Send Telegram Notification (Failure)
+      #   if: failure() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+      #   run: node scripts/send-telegram.js
+      #   env:
+      #     TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      #     TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      #     NOTIFY_STATUS: fail
